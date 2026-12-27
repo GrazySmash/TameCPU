@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/icon.png" width="128" alt="TameCPU icon"></p>
+
 # TameCPU
 
 A menu bar app for macOS that limits how much CPU any of your running apps can use, with a Liquid Glass interface.
@@ -39,7 +41,7 @@ A Mac with Apple silicon and macOS 26 or later.
 
 ## Install
 
-1. Download `TameCPU-1.0.zip` from [Releases](https://github.com/GrazySmash/TameCPU/releases) and unpack it
+1. Download the latest `TameCPU` zip from [Releases](https://github.com/GrazySmash/TameCPU/releases) and unpack it
 2. Move `TameCPU.app` to Applications and open it
 3. macOS will block the first launch, because the app is not notarized by Apple. Open System Settings → Privacy & Security and click "Open Anyway"
 
@@ -74,4 +76,4 @@ GNU General Public License, version 2, the same as AppPolice. See [LICENSE](LICE
 Copyright © 2013–2015 Maksym Stefanchuk
 Copyright © 2026 GrazySmash (changes in TameCPU)
 
-The app icon and the menu bar icon come from AppPolice.
+The icons are drawn by `Tools/make-icons.swift`.
