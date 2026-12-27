@@ -41,9 +41,11 @@ A Mac with Apple silicon and macOS 26 or later.
 
 ## Install
 
-1. Download the latest `TameCPU` zip from [Releases](https://github.com/GrazySmash/TameCPU/releases) and unpack it
-2. Move `TameCPU.app` to Applications and open it
-3. macOS will block the first launch, because the app is not notarized by Apple. Open System Settings → Privacy & Security and click "Open Anyway"
+1. Download the latest `.dmg` from [Releases](https://github.com/GrazySmash/TameCPU/releases/latest) and open it
+2. Drag TameCPU to the Applications folder
+3. Open TameCPU from Applications. macOS will block the first launch, because the app is not notarized by Apple. Open System Settings → Privacy & Security and click "Open Anyway"
+
+TameCPU has no Dock icon or window: look for its icon in the menu bar. A `.zip` with the same app is also available.
 
 ## Build
 
@@ -52,6 +54,8 @@ A Mac with Apple silicon and macOS 26 or later.
 ```
 
 Only the Command Line Tools are needed, not Xcode. The result is `build/TameCPU.app`.
+
+To pack it into a disk image, run `Tools/make-dmg.sh`. It needs Python 3 and an internet connection.
 
 ## How it works, and its limits
 
@@ -67,7 +71,7 @@ TameCPU quickly stops and resumes a process with `SIGSTOP` and `SIGCONT` so that
 
 TameCPU ограничивает нагрузку на процессор для любого вашего запущенного приложения прямо из строки меню. Это **неофициальный форк [AppPolice](https://github.com/fuyu/AppPolice)** Максима Стефанчука (Maksym Stefanchuk), автор оригинала к нему отношения не имеет.
 
-Нужен Mac на Apple silicon и macOS 26 или новее. Готовая сборка лежит в [Releases](https://github.com/GrazySmash/TameCPU/releases); первый запуск нужно разрешить в «Системные настройки → Конфиденциальность и безопасность». Сборка: `./build.sh`, Xcode не требуется. Не запускайте одновременно с AppPolice.
+Нужен Mac на Apple silicon и macOS 26 или новее. Скачайте `.dmg` из [Releases](https://github.com/GrazySmash/TameCPU/releases/latest), откройте его и перетащите TameCPU в «Программы». Значок появится в строке меню. Первый запуск нужно разрешить в «Системные настройки → Конфиденциальность и безопасность». Сборка: `./build.sh`, Xcode не требуется. Не запускайте одновременно с AppPolice.
 
 ## License
 
