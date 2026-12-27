@@ -6,6 +6,18 @@ A menu bar app for macOS that limits how much CPU any of your running apps can u
 
 [По-русски](#по-русски)
 
+<p align="center">
+  <img src="docs/panel-dark.png" width="49%" alt="TameCPU panel in dark mode with two limited apps">
+  <img src="docs/panel-light.png" width="49%" alt="TameCPU panel in light mode with quick limit buttons">
+</p>
+
+<details>
+<summary>Preferences</summary>
+<p align="center"><img src="docs/settings.png" width="60%" alt="TameCPU preferences"></p>
+</details>
+
+<sub>Screenshots use sample data.</sub>
+
 ## Features
 
 - A limit slider for every app right in the list, from 1% to all cores
@@ -25,6 +37,12 @@ A menu bar app for macOS that limits how much CPU any of your running apps can u
 
 A Mac with Apple silicon and macOS 26 or later.
 
+## Install
+
+1. Download `TameCPU-1.0.zip` from [Releases](https://github.com/GrazySmash/TameCPU/releases) and unpack it
+2. Move `TameCPU.app` to Applications and open it
+3. macOS will block the first launch, because the app is not notarized by Apple. Open System Settings → Privacy & Security and click "Open Anyway"
+
 ## Build
 
 ```bash
@@ -32,8 +50,6 @@ A Mac with Apple silicon and macOS 26 or later.
 ```
 
 Only the Command Line Tools are needed, not Xcode. The result is `build/TameCPU.app`.
-
-The app is signed ad hoc and not notarized. If you download a build made on another Mac, macOS will block the first launch: allow it in System Settings → Privacy & Security.
 
 ## How it works, and its limits
 
@@ -49,7 +65,7 @@ TameCPU quickly stops and resumes a process with `SIGSTOP` and `SIGCONT` so that
 
 TameCPU ограничивает нагрузку на процессор для любого вашего запущенного приложения прямо из строки меню. Это **неофициальный форк [AppPolice](https://github.com/fuyu/AppPolice)** Максима Стефанчука (Maksym Stefanchuk), автор оригинала к нему отношения не имеет.
 
-Нужен Mac на Apple silicon и macOS 26 или новее. Сборка: `./build.sh`, Xcode не требуется. Не запускайте одновременно с AppPolice.
+Нужен Mac на Apple silicon и macOS 26 или новее. Готовая сборка лежит в [Releases](https://github.com/GrazySmash/TameCPU/releases); первый запуск нужно разрешить в «Системные настройки → Конфиденциальность и безопасность». Сборка: `./build.sh`, Xcode не требуется. Не запускайте одновременно с AppPolice.
 
 ## License
 

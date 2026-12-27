@@ -14,7 +14,8 @@
 	<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
 	<key>LSMinimumSystemVersion</key><string>26.0</string>
 	<key>LSUIElement</key><true/>
-	<key>NSHumanReadableCopyright</key><string>Copyright © 2013–2015 Maksym Stefanchuk, © 2026 GrazySmash</string>
+	<key>NSHumanReadableCopyright</key><string>Copyright © 2013–2015 Maksym Stefanchuk
+© 2026 GrazySmash</string>
 	<key>NSPrincipalClass</key><string>NSApplication</string>
 </dict>
 </plist>
