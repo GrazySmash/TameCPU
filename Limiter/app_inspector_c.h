@@ -5,7 +5,7 @@
 //  Created by Maksym on 30/10/13.
 //  Copyright (c) 2013 Maksym Stefanchuk. All rights reserved.
 //
-//  Modified for TameCPU by GrazySmash, December 2026:
+//  Modified for TameCPU by Ferily, December 2026:
 //  added mach_ticks_to_ns() for Apple silicon.
 //
 

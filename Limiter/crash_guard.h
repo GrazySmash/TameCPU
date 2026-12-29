@@ -1,5 +1,5 @@
 // TameCPU, an unofficial fork of AppPolice
-// Copyright (c) 2026 GrazySmash
+// Copyright (c) 2026 Ferily
 // SPDX-License-Identifier: GPL-2.0-only
 
 #ifndef TameCPU_crash_guard_h

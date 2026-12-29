@@ -5,7 +5,7 @@
 //  Created by Maksym on 5/19/13.
 //  Copyright (c) 2013 Maksym Stefanchuk. All rights reserved.
 //
-//  Modified for TameCPU by GrazySmash, December 2026:
+//  Modified for TameCPU by Ferily, December 2026:
 //  CPU time is converted from mach ticks to nanoseconds.
 //
 
